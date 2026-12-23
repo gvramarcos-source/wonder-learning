@@ -19,4 +19,5 @@ Each tab is its own page, so search engines and AI tools can find and cite it:
 Shared styles are in `assets/site.css`; the quiz and the copy-email button are in `assets/site.js`.
 Each page has its own title, description, and structured data (the `application/ld+json` block in its head).
 `sitemap.xml` lists every page; update its dates when content changes.
+The logo is `assets/logo.svg` (wide, header) and `assets/logo-stacked.svg`, each with a `-white` version for dark backgrounds; `assets/logo-share.png` is the link preview image.
 Pushing to `main` publishes the site.
