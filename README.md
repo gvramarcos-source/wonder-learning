@@ -12,6 +12,7 @@ Each tab is its own page, so search engines and AI tools can find and cite it:
 | About | `about/index.html` |
 | New Manager MVP | `new-manager-mvp/index.html` |
 | Enterprise Offerings | `enterprise/index.html` |
+| AI Enablement | `ai-enablement/index.html` |
 | Free Resources (with the quiz) | `resources/index.html` |
 | 10 Days to Management Success | `ten-days/index.html` |
 | Book a consultation | `book/index.html` |

@@ -133,3 +133,4 @@ dl { margin: 0; }
 
 /* Plain-English definition under the home page headline */
 .definition { font-size: 1.2rem; line-height: 1.5; font-weight: 700; max-width: 58ch; }
+.worksheet { margin: 0; max-width: 72ch; white-space: pre-wrap; overflow-wrap: anywhere; font: .95rem/1.7 ui-monospace, Consolas, "Courier New", monospace; background: var(--white); border: 1px solid var(--rule); border-left: 4px solid var(--gold); padding: 20px; }
