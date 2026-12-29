@@ -148,3 +148,16 @@ dl { margin: 0; }
 .quote .full { display: grid; gap: 10px; padding-top: 10px; color: var(--ink-soft); }
 .quote .full p { margin: 0; }
 .quote-feature { max-width: 760px; }
+
+/* Hero and page-top photos */
+.wrap.split { display: grid; gap: 36px; align-items: center; grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 900px) { .wrap.split { grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); } }
+.hero-photo { position: relative; margin: 0; width: 100%; max-width: 420px; justify-self: center; }
+.hero-photo img { position: relative; z-index: 1; display: block; width: 100%; height: auto; }
+.hero-photo::after { content: ""; position: absolute; right: -14px; bottom: -14px; width: 72px; height: 72px; background: var(--gold); z-index: 0; }
+.hero .hero-photo::after { background: var(--ink); }
+@media (max-width: 899px) { .hero-photo { max-width: 100%; } .hero-photo img { aspect-ratio: 16 / 9; object-fit: cover; object-position: 50% 22%; } }
+/* Steps icon */
+.start-here { display: flex; gap: 20px; align-items: center; }
+.start-here .steps { flex: none; width: 72px; height: 72px; }
+.start-here > div { display: grid; gap: 8px; min-width: 0; }
