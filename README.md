@@ -14,6 +14,8 @@ Each tab is its own page, so search engines and AI tools can find and cite it:
 | New Manager Workshops | `workshops/index.html` |
 | AI Enablement | `ai-enablement/index.html` |
 | Free Resources (with the quiz) | `resources/index.html` |
+| Guide: 30-60-90 day plan | `resources/30-60-90-day-plan-new-managers/index.html` |
+| Printable 30-60-90 template | `resources/30-60-90-day-plan-template/index.html` |
 | 10 Days to Management Success | `ten-days/index.html` |
 | Book a consultation | `book/index.html` |
 
